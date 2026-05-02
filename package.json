@@ -17,6 +17,6 @@
   },
   "homepage": "https://github.com/HamzaBhatti125/NodeJs-Basics#readme",
   "dependencies": {
-    "uuid": "^3.4.0"
+    "uuid": "^14.0.0"
   }
 }
